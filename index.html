@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LibMap — 作れるもの逆引きライブラリ集</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="site-title">⚡ LibMap</span>
+      <input
+        class="search-box"
+        id="search"
+        type="search"
+        placeholder="ライブラリ名・機能・作りたいものを検索..."
+        autocomplete="off"
+      >
+      <span class="count-badge" id="count"></span>
+    </div>
+  </header>
+
+  <div class="tag-filter" id="tag-filter"></div>
+
+  <main>
+    <div class="card-grid" id="card-grid"></div>
+    <div class="empty-state" id="empty-state">
+      <div style="font-size: 2rem;">🔍</div>
+      <p>該当するライブラリが見つかりませんでした</p>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
